@@ -12,7 +12,7 @@ A free Figma plugin that finds design-system drift (detached instances, unstyled
 
 **[figma-specsheet](https://github.com/alfremiranda/figma-specsheet)** · MIT
 
-A Claude skill that builds and audits design-system spec sheets on the Figma canvas via MCP. Three modes (create, audit, re-audit), a 121-check rubric covering three-tier token aliasing and alpha-composited contrast, and a machine-readable spec block that downstream tools read instead of guessing.
+A Claude skill that builds and audits design-system spec sheets on the Figma canvas via MCP. Three modes (create, audit, re-audit), a 128-check rubric covering three-tier token aliasing and alpha-composited contrast, and a machine-readable spec block that downstream tools read instead of guessing.
 
 **[kindling](https://github.com/alfremiranda/kindling)** · MIT · in progress
 
